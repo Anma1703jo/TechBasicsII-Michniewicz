@@ -3,7 +3,7 @@
 Hey there! Since we didn't do much on our own this week, I just wanted to share my Code for the last exercise. 
 I didn't film it, but it blinked, i swear
 
-```css
+```
 const int LED = 13;
 
 void setup() {
@@ -26,5 +26,5 @@ void loop() {
     digitalWrite(LED, LOW);
     delay(2000);
   }
-} ```
+} 
 
