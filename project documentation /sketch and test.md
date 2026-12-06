@@ -19,6 +19,34 @@ Here is a video:
 
 https://github.com/user-attachments/assets/35e8dbde-6e2f-48f2-9cd6-e5885c3ad9b8
 
+The code I used is from the Arduino Docs. Simply to move the Servo 180 degress and back in the same speed.
+
+```
+#include <Servo.h>
+
+Servo myservo;  
+
+int pos = 0;  
+
+void setup() {
+  myservo.attach(9); 
+}
+
+void loop() {
+  for (pos = 0; pos <= 200; pos += 1) {
+    // in steps of 1 degree
+    myservo.write(pos);            
+    delay(20);                    
+  }
+  for (pos = 200; pos >= 0; pos -= 1) { 
+    myservo.write(pos);            
+    delay(20);                      
+  }
+}
+```
+
+I read, that it is possible to influence the servo, so the performance appears as more dynamic, or organic which would be my goal. This will be tackled in further testing.
+
 I noticed that the way the strings are attached make a huge difference on how it works. Also the crepe making thing with paper and tape wasn't an ideal imitation for
 the future mirror, hinge and base situation, but it's fine for now. I'll probably have to go to the hardware store and check out what options there are to build this thing.
 
